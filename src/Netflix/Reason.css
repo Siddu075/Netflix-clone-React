@@ -1,0 +1,30 @@
+#div1a{
+    border: 2px solid white;
+    height: 220px;
+    width: 360px;
+    border-radius: 10px;
+    background-image: linear-gradient(rgb(18, 18, 81),rgb(66, 17, 145),rgb(97, 38, 97));
+}
+#watch{
+    display: flex;
+    gap: 40px;
+margin-left: 263px;
+}
+#head1{
+    text-align: center;
+    position: relative;
+    top: 30px;
+    font-size: 24px;
+}
+#para5{
+    text-align: justify;
+    font-size: 18px;
+    position: relative;
+    top: 50px;
+    padding: 0px 50px;
+}
+#logo{
+    position: relative;
+    top: 80px;
+    left: 300px;
+}

@@ -1,0 +1,50 @@
+#section1{
+    color: white;
+    background-image: linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)), url(https://assets.nflxext.com/ffe/siteui/vlv3/c95abc7a-8124-4630-bb7a-3b160bdc6de3/web/IN-en-20250915-TRIFECTA-perspective_d3d87aa7-58ed-4c6b-98dc-231ed05ba675_medium.jpg);
+    height: 950px;
+    margin-top: -89px;
+    background-size: cover;
+}
+body{
+    font-family: sans-serif;
+}
+#innersec{
+    position: absolute;
+    top: 250px;
+    left: 500px;
+}
+.head1{
+    font-size: 100px; 
+    text-align: center;  
+}
+#para1{
+    font-size: 30px;
+    text-align: center;
+}
+#para2{
+    font-size: 20px;
+    text-align: center;
+}
+input{
+    width: 460px;
+    padding: 10px;
+    height: 50px;
+    background:none;
+    border: 1px solid gray;
+    font-size: 20px;
+    margin-left: 150px;
+    border-radius: 8px;
+}
+input::placeholder{
+    color:rgb(198, 196, 196);
+}
+button{
+    height: 70px;
+    margin-left: 11px;
+    width: 300px;
+    border-radius: 8px;
+    background-color: rgb(213, 11, 11);
+    color: white;
+    font-size: 27px;
+    border: none;
+}

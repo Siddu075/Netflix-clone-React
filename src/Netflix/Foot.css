@@ -1,0 +1,38 @@
+#footer{
+    display: flex;
+    justify-content: space-around;
+    width: 70%;
+    position: relative;
+    left: 200px;
+}
+#diva,#divb,#divc,#divd{
+    font-size: 20px;
+    text-decoration: underline;
+    color: rgb(191, 190, 190);
+    line-height: 40px;
+}
+#para7{
+    font-size: 23px;
+    color: rgb(191, 190, 190);
+    margin-left: 300px;
+}
+#footeng{
+    background: none;
+    position: relative;
+    left: 200px;
+}
+#para8{
+    margin-left: 200px;
+    font-size: 20px;
+    color: rgb(191, 190, 190);
+}
+#para9{
+    font-size: 16px;
+    color: rgb(191, 190, 190);
+    margin-left: 200px;
+}
+#para9::after{
+    content: "Learn more";
+    text-decoration: underline rgb(68, 125, 195);
+    color:rgb(68, 125, 195);
+}

@@ -1,0 +1,18 @@
+details{
+    border: none;
+    padding: 25px;
+    background-color: rgb(43, 42, 42);
+}
+summary{
+    font-size: 28px;
+}
+#container{
+    padding: 13px;
+    width: 75%;
+    position: relative;
+    left: 280px;
+}
+#para6{
+    font-size: 20px;
+}
+
